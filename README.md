@@ -148,6 +148,6 @@ This is a synthetic test and not a claim about real-world accuracy. Results on r
 - Automatic alerts when the belt slows or stops.
 - Automatic calibration from a printed marker on the belt.
 
-## License
+## Demo video of the project
 
-Add a license of your choice, for example MIT, before sharing the code more widely.
+[Watch the demo](simulated_demo_75s.mp4)
