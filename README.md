@@ -150,4 +150,6 @@ This is a synthetic test and not a claim about real-world accuracy. Results on r
 
 ## Demo video of the project
 
-[Watch the demo](simulated_demo_75s.mp4)
+
+https://github.com/user-attachments/assets/794a3bd3-214d-413d-9afe-d40ff05bc827
+
