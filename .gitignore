@@ -1,5 +1,7 @@
 __pycache__/
 *.pyc
+# videos are uploaded in the Google Form, not stored in git
 *.mp4
 sim_calib.json
 objects*.csv
+sheet.png
